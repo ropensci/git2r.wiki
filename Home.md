@@ -7,7 +7,3 @@ The git2r package gives you programmatic access to Git repositories from R. Inte
 ### Start
 
 - [Installation](Installation)
-
----
-
-[![](http://ropensci.org/public_images/github_footer.png)](http://ropensci.org)
