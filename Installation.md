@@ -1,4 +1,4 @@
-To install the development version of `git2r`, it's easiest to use the devtools package. The installation requires a compiler to compile the `C` code in the package. On Windows the [RTools](http://cran.r-project.org/bin/windows/Rtools/) includes all neccessary tools.
+To install the development version of `git2r`, it's easiest to use the devtools package. The installation requires a compiler to compile the `C` code in the package. On Windows the [RTools](http://cran.r-project.org/bin/windows/Rtools/) distribution includes all neccessary tools.
 
 If not already installed, install the `devtools` package
 ```coffee
