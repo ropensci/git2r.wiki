@@ -40,3 +40,21 @@ is_empty(repo)
 ```coffee
 #> [1] TRUE
 ```
+
+### Create a new bare repository
+Create a temporary directory to hold the repository
+```coffee
+path <- tempfile(pattern="git2r-")
+dir.create(path)
+```
+Initialize the repository
+```coffee
+repo <- init(path, bare=TRUE)
+```
+Check if repository is bare
+```coffee
+is_bare(repo)
+```
+```coffee
+#> [1] TRUE
+```
