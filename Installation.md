@@ -18,4 +18,10 @@ git clone https://github.com/ropensci/git2r.git
 R CMD INSTALL git2r
 ```
 
-**Note:** On a Windows machine, replace `R CMD` with `RCMD`
+Or
+
+```coffee
+git clone https://github.com/ropensci/git2r.git
+cd git2r
+make install
+```
